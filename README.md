@@ -14,8 +14,8 @@ Built by transforming the creative, dark-and-lime **Bianca** portfolio design sy
 - **Local Development Server:** `http://localhost:5500`
 - **Verified GitHub Profile:** [https://github.com/NaitikSharma7804](https://github.com/NaitikSharma7804)
 - **Verified Live Projects:**
-  - **SOMed-AI Portal:** [https://somed-ai-portal-ns-d7c2.vercel.app/](https://somed-ai-portal-ns-d7c2.vercel.app/)
   - **EcoRevive GitHub:** [https://github.com/NaitikSharma7804/EcoRevive](https://github.com/NaitikSharma7804/EcoRevive)
+  - **ReasonLens — Explainable AI Reasoning Engine:** [https://github.com/NaitikSharma7804](https://github.com/NaitikSharma7804)
   - **Smart EV Charging Hub GitHub:** [https://github.com/NaitikSharma7804/SMART-EV-CHARGING-MANAGEMENT-SYSTEM](https://github.com/NaitikSharma7804/SMART-EV-CHARGING-MANAGEMENT-SYSTEM)
 
 ### 📸 Section Showcase
@@ -44,7 +44,7 @@ Built by transforming the creative, dark-and-lime **Bianca** portfolio design sy
   - Hero interactive terminal window with live status indicators and syntax styling.
   - Signature Bianca circular rotating text badge (`BUILD · EXPERIMENT · LEARN · ENGINEER ·`).
   - Typed.js dynamic role transitions (`AI Engineer in the Making`, `Machine Learning Enthusiast`, `LLM Application Developer`, `Full-Stack Engineer`).
-  - Custom SVG/CSS architecture diagram for SOMed-AI pipeline.
+  - Custom SVG/CSS architecture diagram for the ReasonLens 15-node LangGraph reasoning pipeline.
   - Production screenshots from actual repositories.
 
 ---

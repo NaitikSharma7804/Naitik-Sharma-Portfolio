@@ -2,43 +2,43 @@
 
 ## Overview
 
-This document provides a technical deep-dive into the primary engineering projects highlighted across the portfolio. Each project represents hands-on engineering targeting AI, machine learning, systems architecture, and full-stack software development.
+This document provides a technical overview of the primary engineering projects highlighted across the portfolio. Each project reflects hands-on work across Explainable AI, LangGraph workflows, RAG systems, and full-stack software development.
 
 ---
 
-## 1. SOMed-AI — Intelligent Clinical Assistant & Diagnostic Portal
-
-- **Domain:** Applied AI / Healthcare Informatics / Natural Language Processing
-- **Live Demo:** [https://somed-ai-portal-ns-d7c2.vercel.app/](https://somed-ai-portal-ns-d7c2.vercel.app/)
-- **Core Technologies:** Python, BioGPT / Clinical Transformers, LangChain, FastAPI, Next.js, TailwindCSS
-
-### Architecture & Engineering Highlights
-- **Retrieval-Augmented Generation (RAG):** Implemented contextual document retrieval over PubMed clinical abstracts and medical guidelines using vector embeddings (FAISS/ChromaDB).
-- **Prompt Engineering & Safety Guards:** Custom guardrail pipelines ensuring diagnostic recommendations adhere to medical disclaimers and hallucination minimization.
-- **Microservice API:** High-throughput FastAPI endpoints serving asynchronous model inferences with streaming response generation.
-
----
-
-## 2. EcoRevive — Sustainable E-Commerce & Circular Economy Platform
+## 1. EcoRevive — Sustainable Thrift E-commerce Platform
 
 - **Domain:** Full-Stack Web Development / Sustainability Tech
 - **GitHub Repository:** [https://github.com/NaitikSharma7804/EcoRevive](https://github.com/NaitikSharma7804/EcoRevive)
-- **Core Technologies:** React, Next.js, Node.js, Express, MongoDB, TailwindCSS, Cloudinary
+- **Core Technologies:** React.js, TypeScript, Node.js, MongoDB, REST APIs
 
 ### Architecture & Engineering Highlights
-- **Circular Marketplace Mechanics:** Platform connecting eco-conscious consumers with verified refurbished and sustainable goods.
-- **RESTful Architecture:** Scalable backend with JWT-based role authentication (Admin, Seller, Consumer), pagination, and indexing.
-- **Responsive UI/UX:** Mobile-first interface designed for seamless product discovery and checkout flows.
+- **Scalable Marketplace:** Full-stack thrift e-commerce platform implementing REST APIs, payment integration, credit system, and modular marketplace architecture.
+- **LCA Impact Tracking:** Life-cycle-assessment (LCA) based estimation models, async computation pipelines, and data aggregation techniques to quantify environmental savings.
+- **Real-Time Metrics:** Efficient handling of time-series metrics and real-time visualisation.
 
 ---
 
-## 3. Smart EV Charging Management System
+## 2. ReasonLens — Explainable AI Reasoning Engine
 
-- **Domain:** IoT Telemetry / Systems Architecture / Distributed Services
-- **GitHub Repository:** [https://github.com/NaitikSharma7804/SMART-EV-CHARGING-MANAGEMENT-SYSTEM](https://github.com/NaitikSharma7804/SMART-EV-CHARGING-MANAGEMENT-SYSTEM)
-- **Core Technologies:** Python, Django, Redis, PostgreSQL, WebSockets, Chart.js
+- **Domain:** Explainable AI / Agentic Workflows / RAG / Full-Stack
+- **GitHub Profile:** [https://github.com/NaitikSharma7804](https://github.com/NaitikSharma7804)
+- **Core Technologies:** Python, FastAPI, LangGraph, React.js, FAISS, Gemini API
 
 ### Architecture & Engineering Highlights
-- **Real-Time Telemetry Pipeline:** WebSocket-based event streaming for real-time station occupancy, power delivery rates, and queue tracking.
-- **Queue Management & Scheduling:** Asynchronous job queues powered by Celery and Redis to optimize grid loads and charging slot reservation.
-- **Admin Dashboard:** Role-based operations console for municipal station operators to monitor revenue and device health.
+- **15-Node LangGraph Workflow:** Scores and selects candidate reasoning approaches, visualised as an interactive reasoning tree with real-time streaming.
+- **RAG Document Q&A:** Implemented using Gemini Embeddings and FAISS vector search.
+- **Interactive Control:** Supports LLM tool calling, human-in-the-loop clarification, and feedback-driven response personalisation.
+
+---
+
+## 3. Smart EV Charging Station Management System
+
+- **Domain:** Smart Mobility / AI Integration / Full-Stack
+- **GitHub Repository:** [https://github.com/NaitikSharma7804/SMART-EV-CHARGING-MANAGEMENT-SYSTEM](https://github.com/NaitikSharma7804/SMART-EV-CHARGING-MANAGEMENT-SYSTEM)
+- **Core Technologies:** React.js, Node.js, Express.js, MySQL, REST APIs, Maps API, AI
+
+### Architecture & Engineering Highlights
+- **Full-Stack EV Platform:** Supports station discovery, slot booking, payments, and booking management.
+- **Maps & AI Integration:** Integrated Maps API and AI-powered recommendations for station selection.
+- **Admin Dashboard:** Manages users, stations, chargers, and bookings.

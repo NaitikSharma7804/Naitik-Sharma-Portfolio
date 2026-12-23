@@ -19,6 +19,7 @@ const PORTFOLIO_CONFIG = {
     github: "https://github.com/NaitikSharma7804",
     // Configurable LinkedIn profile URL (editable placeholder)
     linkedin: "https://www.linkedin.com/in/naitik-sharma-ai",
+    leetcode: null, // Add your LeetCode profile URL when ready
     resumePdf: "assets/Naitik_Sharma_Resume.pdf",
     availability: "Open to AI/ML Internships & Engineering Opportunities",
     education: {
@@ -41,56 +42,51 @@ const PORTFOLIO_CONFIG = {
   projects: [
     {
       id: "01",
-      title: "SOMed-AI Pharmacovigilance & ADR Reporting Portal",
-      category: "APPLIED AI · LLM INTEGRATION · FULL-STACK",
-      description: "An AI-powered pharmacovigilance and adverse drug reaction reporting platform designed to support structured reporting workflows for patients, pharmacists, and health authorities.",
-      technologies: ["Node.js", "Express.js", "MySQL", "OpenRouter API", "REST APIs", "Voice AI"],
-      aiFocus: "LLM integration, structured extraction, applied AI workflows, API integration, and AI-assisted reporting.",
-      keyContributions: [
-        "Integrated OpenRouter LLMs for structured information extraction from unorganized clinical narratives.",
-        "Implemented voice-based adverse event reporting capabilities with real-time speech processing.",
-        "Designed multi-tier reporting workflows and automated case routing across patients, pharmacists, and regulatory bodies.",
-        "Engineered relational database schema in MySQL for audit-compliant clinical case management."
-      ],
-      // Verified live deployment from resume annotations
-      liveUrl: "https://somed-ai-portal-ns-d7c2.vercel.app/",
-      // Configurable GitHub link
-      githubUrl: "https://github.com/NaitikSharma7804",
-      badge: "Featured AI System",
-      imageType: "architecture"
-    },
-    {
-      id: "02",
-      title: "EcoRevive",
+      title: "EcoRevive — Sustainable Thrift E-commerce Platform",
       category: "SUSTAINABILITY TECH · FULL-STACK ENGINEERING",
-      description: "A sustainable thrift e-commerce platform that combines a marketplace experience with environmental impact tracking.",
-      technologies: ["React.js", "TypeScript", "Node.js", "MongoDB", "REST APIs"],
-      aiFocus: "Full-stack architecture, asynchronous processing, database design, payment integration, and data visualization.",
+      description: "A scalable full-stack thrift e-commerce platform combining a modular marketplace with LCA-based environmental impact tracking.",
+      technologies: ["React.js", "TypeScript", "Node.js", "MongoDB", "REST APIs", "LCA Analytics"],
+      aiFocus: "Full-stack architecture, LCA-based estimation models, async computation pipelines, and real-time time-series visualisation.",
       keyContributions: [
-        "Built full-stack marketplace functionality using modular, reusable application architecture.",
-        "Implemented RESTful APIs, secure payment integration workflows, and an in-app reward credit system.",
-        "Developed Life Cycle Assessment (LCA) based carbon and environmental impact tracking for pre-loved goods.",
-        "Engineered asynchronous processing, data aggregation pipelines, and real-time impact visualizations."
+        "Built a scalable full-stack thrift e-commerce platform implementing REST APIs, payment integration, credit system, and modular marketplace architecture.",
+        "Engineered an impact tracking system leveraging LCA-based estimation models, async computation pipelines, and data aggregation techniques to quantify environmental savings.",
+        "Implemented efficient handling of time-series metrics and real-time visualisation."
       ],
-      liveUrl: null, // Configurable placeholder
+      liveUrl: null, // Add live demo URL when available
       githubUrl: "https://github.com/NaitikSharma7804/EcoRevive",
       badge: "Sustainable Commerce",
       imageType: "branding"
     },
     {
-      id: "03",
-      title: "EV Charging Station Management System",
-      category: "SMART MOBILITY · AI INTEGRATION · FULL-STACK",
-      description: "A full-stack EV charging platform designed to support station discovery, charging-slot booking, payments, and booking management.",
-      technologies: ["React.js", "Node.js", "Express.js", "MySQL", "REST APIs", "Maps API", "AI"],
-      aiFocus: "API integration, relational databases, geospatial interfaces, booking workflows, and AI-assisted recommendations.",
+      id: "02",
+      title: "ReasonLens — Explainable AI Reasoning Engine",
+      category: "EXPLAINABLE AI · LANGGRAPH · RAG · FULL-STACK",
+      description: "A full-stack Explainable AI platform with a 15-node LangGraph workflow that scores and selects candidate reasoning approaches, visualised as an interactive reasoning tree with real-time streaming.",
+      technologies: ["Python", "FastAPI", "LangGraph", "React.js", "FAISS", "Gemini API"],
+      aiFocus: "Multi-node LangGraph orchestration, RAG with Gemini Embeddings and FAISS, LLM tool calling, and human-in-the-loop clarification.",
       keyContributions: [
-        "Developed end-to-end charging-station discovery and time-slotted booking workflows.",
-        "Integrated geospatial mapping functionality for interactive station discovery and live route navigation.",
-        "Integrated AI-powered slot recommendations based on charger velocity, tariff windows, and queue telemetry.",
-        "Created administration workflows for managing users, charging hardware, real-time power metrics, and bookings."
+        "Built a full-stack Explainable AI platform with a 15-node LangGraph workflow that scores and selects candidate reasoning approaches.",
+        "Visualised execution as an interactive reasoning tree with real-time streaming.",
+        "Implemented RAG-based document Q&A using Gemini Embeddings and FAISS, along with LLM tool calling, human-in-the-loop clarification, and feedback-driven response personalisation."
       ],
-      liveUrl: null, // Configurable placeholder
+      liveUrl: null, // Add live demo URL when available
+      githubUrl: "https://github.com/NaitikSharma7804", // Update with exact ReasonLens repo URL
+      badge: "Explainable AI",
+      imageType: "architecture"
+    },
+    {
+      id: "03",
+      title: "Smart EV Charging Station Management System",
+      category: "SMART MOBILITY · AI INTEGRATION · FULL-STACK",
+      description: "A full-stack EV platform for station discovery, slot booking, payments, and booking management with AI-powered recommendations.",
+      technologies: ["React.js", "Node.js", "Express.js", "MySQL", "REST APIs", "Maps API", "AI"],
+      aiFocus: "API integration, relational databases, Maps API geospatial discovery, and AI-powered recommendations.",
+      keyContributions: [
+        "Built a full-stack EV platform for station discovery, slot booking, payments, and booking management.",
+        "Integrated Maps API and AI-powered recommendations for intelligent station selection.",
+        "Developed an admin dashboard for managing users, stations, chargers, and bookings."
+      ],
+      liveUrl: null, // Add live demo URL when available
       githubUrl: "https://github.com/NaitikSharma7804/SMART-EV-CHARGING-MANAGEMENT-SYSTEM",
       badge: "Smart Mobility",
       imageType: "screenshot",
@@ -100,28 +96,26 @@ const PORTFOLIO_CONFIG = {
 
   experience: [
     {
-      role: "Frontend Development Intern",
-      organization: "CodeOrbit Tech",
-      period: "April 2026 – June 2026",
-      type: "Internship",
+      role: "Artificial Intelligence Virtual Intern",
+      organization: "Cisco Networking Academy — Cisco AICTE Virtual Internship Program 2026",
+      period: "June 2026 – August 2026",
+      type: "Virtual Internship",
       description: [
-        "Developed responsive web interfaces using HTML, CSS, JavaScript, and React.js.",
-        "Contributed to real-world frontend development workflows and team engineering standards.",
-        "Collaborated on feature implementation, UI debugging, component optimization, and Git-based collaboration."
+        "Built NetSage AI, a network troubleshooting prototype combining AI diagnosis with a Python rule engine across 40 Cisco lab scenarios (FastAPI, Streamlit, SQLite).",
+        "Designed a human-in-the-loop workflow to accept, edit, or reject diagnoses, with fix verification, audit logging, and analytics for Cisco Packet Tracer labs."
       ],
-      skills: ["React.js", "JavaScript", "HTML5", "CSS3", "Git", "Responsive Design"]
+      skills: ["Python", "FastAPI", "Streamlit", "SQLite", "Rule Engine", "Human-in-the-Loop AI", "Cisco Packet Tracer"]
     },
     {
       role: "Research Intern — Pharmacovigilance & ADR Reporting",
-      organization: "MIT World Peace University (Under Faculty Guidance)",
+      organization: "MIT World Peace University (Under faculty guidance)",
       period: "August 2025 – October 2025",
       type: "Academic Research",
       description: [
-        "Researched pharmacovigilance and adverse drug reaction reporting workflows across healthcare stakeholders.",
-        "Translated clinical case collection, severity assessment, and compliance reporting into technical software specifications.",
-        "Explored AI-assisted data extraction, structured case management, REST APIs, and database design for a digital ADR reporting platform."
+        "Translated pharmacovigilance and ADR case collection, assessment, and reporting requirements into software specifications.",
+        "Explored AI-assisted data extraction, REST APIs, and database design for a digital ADR reporting platform."
       ],
-      skills: ["Applied AI", "LLM Extraction", "Healthcare Tech", "REST APIs", "MySQL", "Software Architecture"]
+      skills: ["Applied AI", "AI Data Extraction", "REST APIs", "Database Design", "Pharmacovigilance", "Software Specifications"]
     }
   ],
 
@@ -131,9 +125,8 @@ const PORTFOLIO_CONFIG = {
       organization: "MIT World Peace University",
       highlight: "Led a team of 200+ students",
       points: [
-        "Coordinated end-to-end planning, logistics, and execution of major university events.",
-        "Managed high-level interactions with industry leaders, corporate executives, and visiting CXOs.",
-        "Oversaw event operations, student team dispatching, and technical conference workflows."
+        "Coordinated end-to-end event planning and execution, managed industry expert interactions, and oversaw event operations.",
+        "Led a team of 200+ students in planning and executing major academic and industry events, including CxO Meets and technical conferences."
       ]
     },
     {
@@ -141,28 +134,32 @@ const PORTFOLIO_CONFIG = {
       organization: "Funkaar Creative Community",
       highlight: "2-Year Leadership Tenure",
       points: [
-        "Founded and led a vibrant multidisciplinary creative community across universities.",
-        "Fostered collaboration among multidisciplinary artists across various technical and artistic domains.",
-        "Organized community projects, productions, cultural showcases, and outreach initiatives."
+        "Founded and led a multidisciplinary creative community, fostering collaboration among artists across various domains.",
+        "Organised projects, events, creative productions, and cultural exchanges."
       ]
     }
   ],
 
   achievements: [
     {
-      title: "Runner-Up — Coder's Arena",
-      issuer: "Intra-College Hackathon",
-      description: "Secured 2nd place for building rapid full-stack software solutions under tight competitive deadlines."
+      title: "Qualified for Round 2 — Smart India Hackathon (SIH)",
+      issuer: "National Hackathon",
+      description: "Advanced to Round 2 of Smart India Hackathon (SIH) through collaborative problem solving and rapid prototyping."
     },
     {
-      title: "Full-Stack Specialization Certification",
+      title: "Runner-Up — Coder's Arena",
+      issuer: "Intra-College Hackathon",
+      description: "Secured runner-up position in Coder's Arena, an intra-college hackathon."
+    },
+    {
+      title: "Full-Stack Certification",
       issuer: "Coursera",
-      description: "Demonstrated proficiency in end-to-end full-stack software development and MERN technologies."
+      description: "Earned a Full-Stack Certification from Coursera, demonstrating proficiency in MERN stack technologies."
     },
     {
       title: "Award of Recognition",
       issuer: "Funkaar Community",
-      description: "Honored for outstanding leadership, team stewardship, and impactful initiatives across a 2-year tenure."
+      description: "Received an Award of Recognition for a successful two-year tenure at Funkaar."
     }
   ]
 };

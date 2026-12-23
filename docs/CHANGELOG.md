@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ---
 
+## [1.1.0] - 2026-12-23
+
+### Changed
+- **Work Experience:** Replaced CodeOrbit Tech with Artificial Intelligence Virtual Intern at Cisco Networking Academy (Cisco AICTE Virtual Internship Program 2026 — NetSage AI across 40 Cisco lab scenarios with FastAPI, Streamlit, SQLite, and human-in-the-loop workflows), and refined MIT-WPU Pharmacovigilance Research Intern bullets.
+- **Featured Projects:** Reordered and updated projects to match the updated resume: EcoRevive (01), ReasonLens — Explainable AI Reasoning Engine with a custom 15-node LangGraph architecture preview (02), and Smart EV Charging Station Management System (03).
+- **Technical Skills & Focus:** Added FastAPI, LangGraph, FAISS, SQLite, and Streamlit; removed OpenRouter API; updated AI Engineering Focus cards to reference ReasonLens, NetSage AI, EcoRevive, and Smart EV.
+- **Achievements:** Added Smart India Hackathon (SIH) Round 2 qualification alongside Coder's Arena Runner-Up, Coursera Full-Stack Certification, and Funkaar Award of Recognition.
+- **Structured Data & Docs:** Updated Schema.org JSON-LD `knowsAbout`, `portfolio-data.js` (including configurable `leetcode` field), `resume_extracted.txt`, `README.md`, `docs/PROJECTS.md`, and `sitemap.xml`.
+
+---
+
 ## [1.0.0] - 2026-10-10
 
 ### Added
