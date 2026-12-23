@@ -31,7 +31,7 @@ const PORTFOLIO_CONFIG = {
       status: "Expected Graduation: July 2028"
     },
     stats: {
-      projects: "10+",
+      projects: "25+",
       hackathons: "8+",
       technologies: "40+",
       eventsOrganized: "15+",
